@@ -1,0 +1,192 @@
+.container{
+    position: fixed;
+    top:0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(3px);
+    z-index: 2000;
+}
+.cross{
+    display: inline-block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    background-color: #d33636;
+    color: #fff;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    margin: 30px 0 0 30px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.chart{
+    width: 90%;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    margin-top: 50px;
+    background-color: #18181ce6;
+    border: 2px solid #404042;
+    border-radius: 20px;
+}
+.graph{
+    width: 100%;
+    height: 300px;
+}
+.name{
+    display: flex;
+    align-items: center;
+    margin: 0 10px 30px;
+}
+.name img{
+    width: 40px;
+    height: 40px;
+    margin-right: 20px;
+}
+.name p{
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+.types{
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+.types button{
+    margin: 5px;
+    background-color: #18181cdb;
+    border: 1px solid #3874ff;
+    color: #3874ff;
+    font-size: 0.9rem;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.types .selected{
+    background-color: #3874ff;
+    color: #fff;
+}
+.details{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 20px 0;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.details div{
+    display: flex;
+    font-size: 1rem;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.details p{
+    margin-right: 0;
+    margin-bottom: 5px;
+    color:#3874ff;
+    font-weight: 700;
+}
+.details span{
+    font-size: 0.9rem;
+    word-break: break-all;
+}
+
+/* Tablet Responsive */
+@media(max-width:768px){
+    .chart{
+        width: 95%;
+        padding: 15px;
+        margin-top: 30px;
+    }
+    .cross{
+        margin: 20px 0 0 20px;
+        width: 25px;
+        height: 25px;
+        line-height: 25px;
+        font-size: 1.2rem;
+    }
+    .graph{
+        height: 250px;
+    }
+    .name img{
+        width: 35px;
+        height: 35px;
+        margin-right: 15px;
+    }
+    .name p{
+        font-size: 1.3rem;
+    }
+    .types button{
+        font-size: 0.8rem;
+        padding: 6px 12px;
+    }
+    .details{
+        margin: 20px 10px 0;
+    }
+    .details div{
+        font-size: 0.9rem;
+    }
+    .details span{
+        font-size: 0.8rem;
+    }
+}
+
+/* Mobile Responsive */
+@media(max-width:480px){
+    .chart{
+        width: 98%;
+        padding: 10px;
+        margin-top: 20px;
+        border-radius: 15px;
+    }
+    .cross{
+        margin: 15px 0 0 15px;
+        width: 25px;
+        height: 25px;
+        line-height: 25px;
+        font-size: 1.1rem;
+    }
+    .graph{
+        height: 200px;
+    }
+    .name{
+        margin: 0 5px 20px;
+    }
+    .name img{
+        width: 30px;
+        height: 30px;
+        margin-right: 10px;
+    }
+    .name p{
+        font-size: 1.1rem;
+    }
+    .types{
+        margin-top: 20px;
+        gap: 8px;
+    }
+    .types button{
+        font-size: 0.7rem;
+        padding: 5px 10px;
+        margin: 3px;
+    }
+    .details{
+        margin: 15px 5px 0;
+        gap: 10px;
+    }
+    .details div{
+        font-size: 0.8rem;
+        min-width: 80px;
+    }
+    .details p{
+        font-size: 0.8rem;
+        margin-bottom: 3px;
+    }
+    .details span{
+        font-size: 0.7rem;
+    }
+}
