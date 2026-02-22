@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Crypto App - Cryptocurrency Price Tracker
 
 A modern cryptocurrency price tracking application built with React and Vite.
@@ -179,3 +180,7 @@ This project is licensed under the MIT License.
 **Developer: negar younesi**  
 **Version: 1.0.0**  
 **Last Updated: February 2026**
+=======
+# crypto-app
+A modern cryptocurrency price tracking application built with React 19 and Vite. Features real-time price data, interactive charts, search functionality, and fully responsive design for all devices.
+>>>>>>> 5548a531253a6449e988c9bf066745f022cb1cb7
