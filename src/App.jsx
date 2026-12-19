@@ -1,7 +1,6 @@
 
 import HomePage from "./components/template/HomePage"
-import Layout from "./components/template/Layout"
-
+import Layout from "./components/template/Layout.jsx"
 function App() {
   return (
     <Layout>
